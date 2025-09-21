@@ -1,0 +1,15 @@
+.ag-grid-alpine{
+    --ag-foreground-color: black;
+    --ag-background-color: #fff;
+    --ag-header-background-color: #0000ff73;
+    /* --ag-row-hover-color: #323f4b; */
+}
+.green-cell{
+    background-color: rgba(0, 128, 0, 0.171);
+    font-weight: bold;
+}
+.blue-row{
+    background-color: #0000ff3a;
+    padding: 0px;
+
+}
